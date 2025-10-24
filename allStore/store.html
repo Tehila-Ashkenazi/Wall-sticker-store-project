@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>כל החנות</title>
+    <link rel="icon" type="image/png" href="../פרויקט/Sticker.png">
+    <link rel="stylesheet" href="store.css">
+     <link rel="stylesheet" href="../פרויקט/fontawesome/fontawesome/css/all.min.css"/>
+     <link rel="stylesheet" href="../nav/nav.css">
+</head>
+<body>
+   <html lang="he" dir="rtl">
+  <head>
+    <header class="navbar">
+      <nav>
+        <h3></h3>
+        <a  class="nav-links" onclick="home()">בית</a>
+        <a class="nav-links" onclick="about()">אודות</a>
+        <div>
+          <img src="../פרויקט/Sticker.png" class="logo">
+        </div>
+        <details>
+          <summary class="nav-links">קטגוריות </summary>
+          <ul>
+            <li onclick="createCards('ילדים')" class="nav-links"> ילדים</li>
+            <li onclick="createCards('נוער')" class="nav-links">נוער</li>
+            <li onclick="createCards('חדרי שינה')" class="nav-links">חדרי שינה </li>
+            <li onclick="createCards('סלון ומטבח')" class="nav-links"> סלון ומטבח</li>
+          </ul>
+        </details>
+        <a class="nav-links" onclick="createCards('כל החנות')">כל החנות</a>
+        <!-- //סל קניות -->
+        <i class="fa-solid fa-shopping-cart" onclick="ShoppingCart()"></i>
+        <!-- מועדפים -->
+        <i class="fa-brands fa-gratipay" onclick="love()"></i>
+         <!--  הגדרות אשיות -->
+        <i class="fa-solid fa-user-cog" onclick="setting()"></i>
+      </nav>
+    </header>
+    <div id=card-container></div>
+    <script src="./product.js"></script>
+    <script src="./store.js"></script>
+    <script src="../nav/nav.js"></script>
+   </body>
+</html>

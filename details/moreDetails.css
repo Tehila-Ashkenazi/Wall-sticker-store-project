@@ -1,0 +1,84 @@
+#detail-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* כל הגובה של הדף */
+    background-color: #f0f0f0; /* רקע נעים */
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.card img.pic {
+    width: 50%;
+    object-fit: cover;
+    height: 100%;
+}
+
+.content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.name {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: right;
+}
+
+.price, .size, .desc {
+    font-size: 1.2rem;
+    margin-bottom: 0.7rem;
+    color: #444;
+    text-align: right;
+}
+
+.icon-container {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.icon, .heart {
+    cursor: pointer;
+    font-size: 1.8rem;
+    color: #666;
+}
+
+.icon:hover {
+    color: #ff69b4;
+}
+.heart:hover {
+    color: red;
+}
+.message{
+    position: fixed;
+    top: 25vh;
+    left: 85vh;
+  width: 15%;
+  height: 5vh;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+     background-color:rgb(43, 143, 161);
+    color: rgb(237, 78, 105);
+    z-index: 1000;
+    text-align: center;
+ 
+}
+.message.hidden {
+    display: none;
+}
+
+

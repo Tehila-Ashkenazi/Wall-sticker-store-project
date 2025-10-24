@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הגדרות אישיות</title>
+  <link rel="icon" type="image/png" href="../פרויקט/Sticker.png">
+  <link rel="stylesheet" href="../nav/nav.css">
+    <link rel="stylesheet" href="../פרויקט/fontawesome/fontawesome/css/all.min.css"/>
+</head>
+<body>
+  <html lang="he" dir="rtl">
+  <head>
+    <header class="navbar">
+      <nav>
+        <h3></h3>
+        <a  class="nav-links" onclick="home()">בית</a>
+        <a class="nav-links" onclick="about()">אודות</a>
+        <div>
+          <img src="../פרויקט/Sticker.png" class="logo">
+        </div>
+        <details>
+          <summary class="nav-links">קטגוריות </summary>
+          <ul>
+            <li onclick="createCards('ילדים')" class="nav-links"> ילדים</li>
+            <li onclick="createCards('נוער')" class="nav-links">נוער</li>
+            <li onclick="createCards('חדרי שינה')" class="nav-links">חדרי שינה </li>
+            <li onclick="createCards('סלון ומטבח')" class="nav-links"> סלון ומטבח</li>
+          </ul>
+        </details>
+        <a class="nav-links" onclick="createCards('כל החנות')">כל החנות</a>
+        <!-- //סל קניות -->
+        <i class="fa-solid fa-shopping-cart" onclick="ShoppingCart()"></i>
+        <!-- מועדפים -->
+        <i class="fa-brands fa-gratipay" onclick="love()"></i>
+        <!-- להתחברות והרשמה -->
+        <i class="fa-solid fa-user-alt"></i>
+        <!--  הגדרות אשיות -->
+        <i class="fa-solid fa-user-cog" onclick="setting()"></i>
+      </nav>
+    </header>
+     <details>
+    <summary class="nav-links">בחר צבע רקע </summary>
+    <ul>
+      <li onclick="changeBackColor('pink')">ורוד</li>
+      <li onclick="changeBackColor('blue')">כחול</li>
+      <li onclick="changeBackColor('green')">ירוק</li>
+    </ul>
+    </details>
+    <details>
+      <summary class="nav-links">בחר צבע גופן </summary>
+      <ul>
+        <li onclick="fontColor('pink')">ורוד</li>
+        <li onclick="fontColor('blue')">כחול</li>
+        <li onclick="fontColor('green')">ירוק</li>
+      </ul>
+    </details>
+    <details>
+      <summary class="nav-links">בחר גודל גופן </summary>
+      <ul>
+        <li onclick="fontSize('large')" >גדול </li>
+        <li onclick="fontSize('medium')">בנוני</li>
+        <li onclick="fontSize('small')">קטן</li>
+      </ul>
+    </details>
+    <script src="../nav/nav.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+var cart=(function($){var that=this;this.MINICART_IS_OPEN=!1;that.DONT_CLOSE=!1;that.xhr=null;this.openMiniCart=function(){if($(window).width()>767){$("#modalMiniCart").modal('show');this.MINICART_IS_OPEN=!0}else{setTimeout(function(){document.location.href=TAKIART_CART_URL},1000)}}
+this.addToCart=function(p_id,v_id,element){if($("#addToCart").hasClass("processing"))return;$("#addToCart").addClass("processing");if($("#product .options.colors").length)
+$("#previewInput").val(btoa($("#product #preview img").attr("src")));var data={product_id:p_id,variation_id:v_id};if(isNaN(p_id)){if($("#product").is(".custom")){var cropData=$("#gallery .display > img").cropper("getCropBoxData"),cropContainerWidth=$(".cropper-wrap-box").width(),cropImgWidth=$('.cropper-view-box img').width(),cropWidthDiff=cropContainerWidth-cropImgWidth,cropLeftDistance=cropWidthDiff/2;$("#cropWidth").val(cropData.width);$("#cropHeight").val(cropData.height);$("#cropLeft").val(Math.round(cropData.left)-Math.round(cropLeftDistance));$("#cropTop").val(cropData.top);$("#cropFullWidth").val(cropImgWidth)}
+if($("#product").length){p_id=$("#product_id").val();v_id=$("#variation_id").val();data=$("#product").serializeArray();console.dir(data)}else return}
+if(typeof v_id==="undefined"||isNaN(v_id))
+delete data.variation_id;if(typeof element!=="undefined"){if(element.is(".disabled"))
+return;element.addClass("disabled")}
+$.ajax({url:TAKIART_AJAX+"?action=addToCart",type:"POST",data:data,success:function(result){$("#addToCart").removeClass("processing");var items=Number($("#mini-cart-count").attr("data-count"))+1;$("#mini-cart-count").attr("data-count",items);$("#mini-cart-count").text(items);$(".mini-cart-container").html("").append(result);that.openMiniCart()}})};return this})(jQuery)

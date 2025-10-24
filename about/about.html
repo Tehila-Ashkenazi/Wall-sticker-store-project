@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אודות</title>
+    <link rel="icon" type="image/png" href="../פרויקט/Sticker.png">
+    <link rel="stylesheet" href="../פרויקט/fontawesome/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="../nav/nav.css">
+</head>
+<body>
+    <header class="navbar">
+      <nav>
+        <h3></h3>
+        <a  class="nav-links" onclick="home()">בית</a>
+        <a class="nav-links">אודות</a>
+        <div>
+          <img src="../פרויקט/Sticker.png" class="logo">
+        </div>
+        <details>
+          <summary class="nav-links">קטגוריות </summary>
+          <ul>
+            <li onclick="createCards('ילדים')" class="nav-links"> ילדים</li>
+            <li onclick="createCards('נוער')" class="nav-links">נוער</li>
+            <li onclick="createCards('חדרי שינה')" class="nav-links">חדרי שינה </li>
+            <li onclick="createCards('סלון ומטבח')" class="nav-links"> סלון ומטבח</li>
+          </ul>
+        </details>
+        <a class="nav-links" onclick="createCards('כל החנות')">כל החנות</a>
+        <!-- //סל קניות -->
+        <i class="fa-solid fa-shopping-cart" onclick="ShoppingCart()"></i>
+        <!-- מועדפים -->
+        <i class="fa-brands fa-gratipay" onclick="love()"></i>
+        <!-- להתחברות והרשמה -->
+        <i class="fa-solid fa-user-alt" onclick="login()"></i>
+         <!--  הגדרות אשיות -->
+        <i class="fa-solid fa-user-cog" onclick="setting()"></i>
+      </nav>
+      </header>
+    <div class="about-container">
+        <h1 class="about-title">קצת עלינו</h1>
+      <div class="about-text">
+            <p>
+                ברוכים הבאים לאתר שלנו – הבית לעיצוב קירות שישנה את הדרך שבה אתם רואים את החלל שלכם!
+            </p>
+            <p>
+                אנו מתמחים ביצירת פתרונות עיצוב ייחודיים, מקוריים ומרהיבים לקירות – בין אם מדובר בבית פרטי, משרד, חנות או כל חלל אחר. עם שילוב של יצירתיות, ניסיון וחזון, אנו מציעים מגוון רחב של סגנונות, חומרים וטקסטורות שיכולים להפוך כל קיר ליצירת אמנות.
+            </p>
+            <p>
+                כל פרויקט נבנה מתוך הקשבה לצרכים שלכם, התאמה אישית וירידה לפרטים הקטנים. המטרה שלנו – לגרום לכם להתאהב מחדש בקירות שסביבכם.
+            </p>
+            <p>
+                תודה שבחרתם בנו. נשמח להיות חלק מהעיצוב הבא שלכם!
+            </p>
+        </div>
+        
+        <h1>הגלריה שלנו</h1>
+<header>
+        <div class="gallery">
+            <img src="../פרויקט/נוער/18.jpg" class="slide" alt="קישוט קיר 3">
+            <img src="../פרויקט/ילדים/7.webp" class="slide" alt="קישוט קיר 3">
+            <img src="../פרויקט/סלון/56.jpg" class="slide" alt="קישוט קיר 3">
+        </div>
+      </header>
+    
+      <script src="../nav/nav.js"></script>
+      
+</body>
+</html>

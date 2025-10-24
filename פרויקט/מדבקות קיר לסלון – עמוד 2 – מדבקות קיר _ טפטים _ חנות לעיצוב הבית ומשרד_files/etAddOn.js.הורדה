@@ -1,0 +1,230 @@
+const etIcon = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAeAB4AAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAABAAEDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigD//2Q==';
+const gridIcon = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAeAB4AAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAABAAEDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigD//2Q==';
+var uirns = {
+        baseListener:function baseListener(){
+                var mainDiv = document.createElement("div");
+                let escaped = "<!DOCTYPE html><html><style>#custom-menu-button692ef92b{ /*transform: translateX(-50%);*/ z-index: 9999998; /* transform: translateY(-50%);*/ border: none; cursor: pointer; background-size: 53%; background-image: url("+etIcon+"); background-repeat: no-repeat; background-position: center; box-sizing: border-box; display: inline-flex; flex-direction: row; justify-content: flex-end; align-items: center; padding: 6px 10px 6px 6px; position: fixed; width: 40px; height: 45px; left: 0px; top: 50%; border-width: 1px 1px 1px 0px; border-style: solid; border-color: #D9D9D9; border-radius: 0px 40px 40px 0px; transition: transform 0.3s ease; } #custom-menu-button692ef92b:hover{ transform: translateX(5px); } @media screen and (max-width: 600px) { #bottomBaraffcc914 { flex-wrap: wrap; } .circle,#helpButton,.showImagesButton,#sendPicsAPI8c9ab12f { margin-right: 5px; margin-bottom: 5px; } #bottom-paragraphfe3c8415,#openOrBlockP { margin-left: 0; margin-top: 5px; } } @media print { #main-addon8ebe8f62 { display: none; } } #main-addon8ebe8f62{ direction: rtl; } #custom-menuca2457ba { z-index: 9998; display:none; flex-direction: column; align-items: flex-end; padding: 0px; text-align: right; padding-left: 0px; position: fixed; width: 300px; height: 135px; left: 70px; top: calc(50% - 160px/2); background: #FFFFFF; box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.15); border-radius: 12px; } #custom-menuca2457ba ul { display: list-item; position: absolute; top: 10px; right: 32px; list-style-type: none !important; padding: 0; margin: 0; } #custom-menuca2457ba ul li { padding: 5px 0; list-style-type: none !important; margin:0; left: 10px; } #custom-menuca2457ba ul li a { color: #333; text-decoration: none; display: block; } #custom-menuca2457ba li:not(:last-child) a { border-bottom: 1px solid #ddd; } #custom-menuca2457ba li:last-child a { border-bottom: 1px solid #ddd; text-align: center; } #custom-menuca2457ba li:first-child a { /*margin-top: 20px; */ } #custom-menuca2457ba ul li a:hover { background-color: lightgrey; } #selected-pictures-container051c9aa5 { background-color: #132D23; position: fixed; bottom: 5.47%; text-align: center; left: 45%; transform: translateX(-50%); max-width: 25%; max-height: 17%; border-radius: 5px 5px; overflow-x: scroll; overflow-y: hidden; white-space: nowrap; } .selected-picture9518bdfc { display: inline-block; margin-right: 10px; border: none; padding: 2px; } .bordered-container { padding: 10px; } .grid-container79d6aab6::-webkit-scrollbar,#selected-pictures-container051c9aa5::-webkit-scrollbar { width: 8px; height: 8px; } .grid-container79d6aab6::-webkit-scrollbar-track ,#selected-pictures-container051c9aa5::-webkit-scrollbar-track { background: #132D23; } .grid-container79d6aab6::-webkit-scrollbar-thumb,#selected-pictures-container051c9aa5::-webkit-scrollbar-thumb { background: #358F6D; border-radius: 80px; } .grid-container79d6aab6::-webkit-scrollbar-thumb:hover,#selected-pictures-container051c9aa5::-webkit-scrollbar-thumb:hover { background: #c9c9c9; } .selected-picture9518bdfc img { max-width: 100px; max-height: 100px; border: none; } #x-button64e41de9 { display:none; width: 20px; height: 20px; position: relative; background-color: transparent; border: #333; cursor: pointer; left: -300px; } #x-button64e41de9:before, #x-button64e41de9:after { content: ''; position: absolute; top: 50%; left: 50%; width: 70%; height: 2px; background-color: #000; } #x-button64e41de9:before { transform: translate(-50%, -50%) rotate(45deg); } #x-button64e41de9:after { transform: translate(-50%, -50%) rotate(-45deg); } #bottomBaraffcc914 { display: none; position: fixed; justify-content: space-between; z-index: 9999; left: 25%; width: 40%; height: 50px; background-color: #132D23; transition: bottom 0.3s ease; border-radius: 40px 40px 40px 40px; color:white ; align-items: center; } #bottomBaraffcc914.showcec96401 { display:flex; bottom: 2px; flex-direction:row; } .left-aligned-button80c131b2 { width: 35px; order: 7; color:white; height: 18px; font-style: normal; font-weight: 400; font-size: 14px; line-height: 18px; align-items: center; text-align: right; letter-spacing: 0.025em; text-decoration-line: underline; text-align: left; padding: 15px 15px 15px 20px ; cursor: pointer; } #overlay3c6bb8e4 { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); z-index: 9998; } .grid-container79d6aab6 { flex-direction:row; max-height: 75%; max-width: 80%; display: none; position: fixed; margin: 10% auto; flex-wrap: wrap; justify-content: center; align-items: center; top: 29%; left: 50%; transform: translate(-50%, -50%); background-color: #132D23; border-radius: 8px; padding: 20px; z-index: 1990099; overflow-y: auto; } .grid-container79d6aab6 button { position: sticky; top: 5%; right: 99%; color:white; background-color: #132D23; border: none; cursor: pointer; } #bottom-paragraphfe3c8415 { text-align: left; margin-right: 2%; margin-left: -13%; order:4; } .grid-item3331b4d4 img { max-width: 80%; max-height: 80%; padding:10px; display: grid; object-fit: cover; } .grid-item3331b4d4{ max-width: 30%; max-height: 30%; } #sendPicsAPI8c9ab12f { margin-left: -7%; background: #358F6D; border-radius: 8px; flex: none; margin-right: 3%; order: 6; cursor: pointer; border: none; display: flex; flex-direction: row; justify-content: center; align-items: center; padding: 12px 20px; gap: 8px; height: 30px; box-sizing: border-box; color: white; flex-grow: 0; justify-items: center; font-weight: bold; } #helpButton{ background-image: url(/home/nir/Desktop/qm.png); max-width: 15%; max-height: 15%; position: fixed; } #showImagesButton{ margin-left: -7%; cursor:pointer; padding:10px 20px; width: 2.5%; text-decoration: none; border: none; margin-right: 5%; border-radius: 5px; order: 5; } .opacityClass{ opacity: 50%; cursor: default !important; } #openOrblockP{ text-align: right; order: 2; margin-right: -8%; } .circle{ width: 20px; margin-right: -9%; height: 20px; border-radius: 50%; border: 1px solid white; order:3; justify-content: center; text-align: center; color: white; font-size: 13px; margin-right: -5%; font-weight: bold; }</style> <div id='main-addon8ebe8f62' style='font-size:15px'> <button id='custom-menu-button692ef92b' title='סרגל הכלים של אתרוג'></button> <div id='custom-menuca2457ba'> <button id='x-button64e41de9'></button> <ul> <li><a href='https://my.etrog.net.il/he/%D7%90%D7%96%D7%95%D7%A8-%D7%90%D7%99%D7%A9%D7%99' id=''>כניסה לאזור האישי</a></li> <li><a href='#' id='report-should-block-picture5a5bc934'>דיווח על תמונה שצריכה <b>להחסם</b> לגלישה</a></li> <li><a href='#' id='report-should-allow-picture4b0d2c83'>דיווח על תמונה שצריכה <b>להפתח</b> לגלישה</a></li> <li><a href='#' id='hide-toolbara982c094'>הסתר סרגל כלים באתר זה</a></li> </ul> </div> <div id='bottomBaraffcc914'> <div id='selected-pictures-container051c9aa5'> </div> <div id='exitBottomBar1e5af4f9' class='left-aligned-button80c131b2' style='box-sizing:content-box;'>ביטול</div> <button class='opacityClass' id='sendPicsAPI8c9ab12f'>שליחה לדיווח</button> <div title='לחצו קליק ימני על התמונות הרצויות לדיווח' class='circle'>?</div> <div id='showImagesButton'> <img src='"+gridIcon+"' title='פתח את תמונות האתר בתצוגה נפרדת' style='max-width:none; width:30px; box-sizing: unset;-webkit-box-sizing: unset; display: block; width: 30px;'> </div> <img style='width:3%;order:1;height: 40%;margin-right:1%;' src='"+etIcon+"'> <div id='bottom-paragraphfe3c8415'></div> </img> </img> <div id='openOrblockP'>דיווח על תמונה שצריכה <b id='4242'></b> לגלישה</div> </div> <div id='overlay3c6bb8e4'></div> <div id='imageGridd0b3320b' class='grid-container79d6aab6'> <button id='closeGridButtonb8ecd4c2'>X</button> </div> </div><html>";
+     
+		
+		if(navigator.userAgent.includes("Chrome")){
+                        const escapeHTMLPolicy = trustedTypes.createPolicy("myEscapePolicy", {
+                                createHTML: (string) => string,
+                        });
+                        mainDiv.innerHTML=escapeHTMLPolicy.createHTML(escaped);
+                }
+                else if(navigator.userAgent.includes("Firefox")){
+                        mainDiv.innerHTML= escaped;
+                }else{
+			mainDiv.innerHTML='';
+			return;
+		}
+                
+                var gebn=document.getElementsByName('ntsp_block_page');
+                if(gebn.length) ntsp_block_page=gebn[0].value;
+                document.body.appendChild(mainDiv);
+                //if(gebn.length &&!(ntsp_block_page.indexOf('&user_id=559500&') !==-1 || ntsp_block_page.indexOf('&user_id=458111&') !==-1 || ntsp_block_page.indexOf('&user_id=454127&') !==-1 ||  ntsp_block_page.indexOf('&user_id=601800&') !== -1 || ntsp_block_page.indexOf('&user_id=230985&')!==-1 || ntsp_block_page.indexOf('&user_id=556022&')!==-1))	mainDiv.style.display = 'none';
+                var main_addon_8ebe8f62= document.getElementById("main-addon8ebe8f62");
+                var mainMenuButton_692ef92b = document.getElementById("custom-menu-button692ef92b");
+                var exitMainMenuButton_64e41de9 = document.getElementById("x-button64e41de9");
+                var mainMenu_ca2457ba = document.getElementById("custom-menuca2457ba");
+                //var closeButton = document.getElementById("close-menu");
+                var reportPictureBlockLink_5a5bc934 = document.getElementById("report-should-block-picture5a5bc934");
+                var reportPictureAllowLink_4b0d2c83 = document.getElementById("report-should-allow-picture4b0d2c83");
+                var selectedPicturesContainer_051c9aa5 = document.getElementById("selected-pictures-container051c9aa5");
+                var bottomBar_affcc914 = document.getElementById('bottomBaraffcc914');
+                var hide_toolbar_a982c094=document.getElementById('hide-toolbara982c094');
+                var exitGrid_b8ecd4c2 = document.getElementById('closeGridButtonb8ecd4c2');
+                var sendPicsAPI_8c9ab12f = document.getElementById('sendPicsAPI8c9ab12f');
+                var exitBottomBarEle = document.getElementById("exitBottomBar1e5af4f9")
+                var selectedPicturesArr_f1911b10 = [];
+                var selectingPicturesMode_ef805740 = false;
+                var isAllowMode,isLastAllow;
+                if(window.top!=window.self) main_addon_8ebe8f62.remove();
+                mainMenuButton_692ef92b.addEventListener("click", function() {
+                        mainMenu_ca2457ba.style.display = (mainMenu_ca2457ba.style.display === "block") ? "none" : "block";
+                        exitMainMenuButton_64e41de9.style.display = (exitMainMenuButton_64e41de9.style.display === "block") ? "none" : "initial";
+                        selectingPicturesMode_ef805740 = false;
+                        //selectedPicturesArr_f1911b10 = [];
+                        //selectedPicturesContainer_051c9aa5.innerHTML = '';
+                });
+                hide_toolbar_a982c094.addEventListener("click",function(){
+                        main_addon_8ebe8f62.remove();
+                });
+
+                exitMainMenuButton_64e41de9.addEventListener("click", function() {
+                        mainMenu_ca2457ba.style.display = "none";
+                        exitMainMenuButton_64e41de9.style.display= "none";
+                        //selectedPicturesContainer_051c9aa5.style.display= "none";
+                        //selectingPictures = false;
+                        //selectedPicturesArr_f1911b10 = [];
+                        //selectedPicturesContainer_051c9aa5.innerHTML = '';
+                });
+
+                if(exitBottomBarEle) exitBottomBarEle.addEventListener("click",exitBottomBar);
+
+                function exitBottomBar(){
+                        mainMenu_ca2457ba.style.display = "none";
+                        exitMainMenuButton_64e41de9.style.display= "none";
+                        selectedPicturesContainer_051c9aa5.style.display= "none";
+                        document.getElementById('imageGridd0b3320b').style.display="none";
+                        document.getElementById('overlay3c6bb8e4').style.display="none";
+                        bottomBar_affcc914.classList.remove("showcec96401");
+                        selectingPicturesMode_ef805740 = false;
+                        selectedPicturesArr_f1911b10 = [];
+                        selectedPicturesContainer_051c9aa5.innerHTML = '';
+                        document.removeEventListener('contextmenu',choosePics);
+                }
+
+                function choosePics(event) {
+                        event.preventDefault();
+                        if (selectingPicturesMode_ef805740 && event.target.tagName === "IMG") {
+                            selectedPicturesContainer_051c9aa5.style.display= "block";
+                            let imgSrc = event.target.src;
+                            if(!imgSrc.length){
+                                imgSrc=event.target.srcset;
+                                const pattern = /(.*?\.jpe?g|.*?\.png)/;
+                                const matches = imgSrc.match(pattern);
+                                if(matches) imgSrc=matches[0];
+                            }
+                            var pictureIndex = selectedPicturesArr_f1911b10.indexOf(imgSrc);
+                            if (pictureIndex === -1 && event.target.parentNode.classList[0]!=="selected-picture9518bdfc") {
+                                    var thumbnail = document.createElement("div");
+                                    thumbnail.classList.add("selected-picture9518bdfc");
+                                       
+                                   thumbnail.innerHTML = '<img src="' + imgSrc + '" title="לחץ קליק ימני כדי להסיר">';
+                                   selectedPicturesContainer_051c9aa5.appendChild(thumbnail);
+                                   selectedPicturesArr_f1911b10.push(imgSrc);
+                            }
+                            if(selectedPicturesArr_f1911b10.length){
+                                    
+                                    selectedPicturesContainer_051c9aa5.classList.add("bordered-container");
+                            }
+                            selectedPicturesArr_f1911b10.length>0?sendPicsAPI_8c9ab12f.classList.remove("opacityClass"):sendPicsAPI_8c9ab12f.classList.add("opacityClass");
+                            document.getElementById("bottom-paragraphfe3c8415").innerText = `x ${selectedPicturesArr_f1911b10.length}`;
+                        }
+                }
+
+                function reportMode(e) {
+                        e.preventDefault();
+                        isAllowMode=(e.target.id==='report-should-allow-picture4b0d2c83'||e.target.parentNode.id==='report-should-allow-picture4b0d2c83');
+                        selectedPicturesArr_f1911b10 = [];
+                        selectedPicturesContainer_051c9aa5.innerHTML = '';
+                        if(bottomBar_affcc914.classList.contains("showcec96401")){
+                               
+                                if(isLastAllow===isAllowMode){
+                                        bottomBar_affcc914.classList.remove("showcec96401")
+                                        selectingPicturesMode_ef805740 = false;
+                                        
+                                }else{
+                                        selectedPicturesArr_f1911b10.length>0?sendPicsAPI_8c9ab12f.classList.remove("opacityClass"):sendPicsAPI_8c9ab12f.classList.add("opacityClass");
+                                        document.getElementById("bottom-paragraphfe3c8415").innerText = `x ${selectedPicturesArr_f1911b10.length}`;
+                                        selectingPicturesMode_ef805740 = true;
+                                        document.getElementById("4242").innerText =`${isAllowMode?'להפתח':'להחסם'}`;
+                                        document.addEventListener("contextmenu", choosePics);
+
+                                }
+                                
+                        }else{
+                                bottomBar_affcc914.classList.add('showcec96401');
+                                selectingPicturesMode_ef805740 = true;
+                                selectedPicturesArr_f1911b10.length>0?sendPicsAPI_8c9ab12f.classList.remove("opacityClass"):sendPicsAPI_8c9ab12f.classList.add("opacityClass");
+                                document.getElementById("bottom-paragraphfe3c8415").innerText = `x ${selectedPicturesArr_f1911b10.length}`;
+                                document.getElementById("4242").innerText =`${isAllowMode?'להפתח':'להחסם'}`;
+                                document.addEventListener("contextmenu", choosePics);
+                        }
+                        isLastAllow=isAllowMode;
+                        
+                };
+
+                reportPictureBlockLink_5a5bc934.addEventListener("click",reportMode);
+                reportPictureAllowLink_4b0d2c83.addEventListener("click",reportMode);
+
+                selectedPicturesContainer_051c9aa5.addEventListener("contextmenu", function(event) {
+                    if (event.target.tagName === "IMG") {
+                        var src = event.target.src;
+                        selectedPicturesArr_f1911b10 = selectedPicturesArr_f1911b10.filter(item => {
+                            return item !== src;
+                        });
+                    if(!selectedPicturesArr_f1911b10.length) selectedPicturesContainer_051c9aa5.classList.remove("bordered-container");
+                    event.target.parentNode.remove();
+                    }
+                });
+
+		const showImagesButton = document.getElementById('showImagesButton');
+                if(showImagesButton) showImagesButton.addEventListener('click', function() {
+                        var imageGrid_d0b3320b = document.getElementById('imageGridd0b3320b');
+                        if(imageGrid_d0b3320b.style.display === 'flex') return;
+                        var overlay3c6bb8e4 = document.getElementById('overlay3c6bb8e4');
+                        // get all the img elements in the document, filter out the duplicates and the invalid ones, and map their src attributes to an array
+                        const srcArray = Array.from(new Set(document.querySelectorAll("img"))).filter(img => (img.src||img.srcset) && img.naturalWidth && img.naturalHeight<1500 && img.complete && !img.classList.contains("selected-picture9518bdfc")).map(img => 
+                                {
+                                        if(img.src.length) return img.src; 
+                                        else{
+                                                imgSrc=img.srcset;
+                                                const pattern = /(.*?\.jpe?g|.*?\.png)/;
+                                                const matches = imgSrc.match(pattern);
+                                                if(matches) imgSrc=matches[0]; 
+                                                return imgSrc;
+                                        }
+                                });
+                        // get all the background image URLs in the document and filter out the duplicates
+                        const bgArray = Array.from(new Set(document.getElementsByTagName("*"))).map(element => window.getComputedStyle(element).backgroundImage).filter(bgImage => bgImage && bgImage.match(/url\(["']?(.+?)["']?\)/)).map(bgImage => bgImage.match(/url\(["']?(.+?)["']?\)/)[1]);
+                        // concatenate the two arrays and remove the duplicates using the Set object
+                        const allImages = Array.from(new Set(srcArray.concat(bgArray)));
+                        allImages.forEach(image=>{
+                                var gridItem = document.createElement('div');
+                                gridItem.classList.add('grid-item3331b4d4');
+                                var img = document.createElement('img');
+                                img.classList=[];
+                                img.style='';
+                                img.src=image;
+                                gridItem.appendChild(img);
+                                imageGrid_d0b3320b.appendChild(gridItem);
+                        });
+                        overlay3c6bb8e4.style.display = 'block';
+                        imageGrid_d0b3320b.style.display = 'flex';
+                });
+
+                if(exitGrid_b8ecd4c2) exitGrid_b8ecd4c2.addEventListener('click', function() {
+                        var overlay3c6bb8e4 = document.getElementById('overlay3c6bb8e4');
+                        var imageGrid_d0b3320b = document.getElementById('imageGridd0b3320b');
+                        
+                        imageGrid_d0b3320b.innerHTML = '';
+                        imageGrid_d0b3320b.appendChild(exitGrid_b8ecd4c2);
+
+                        overlay3c6bb8e4.style.display = 'none';
+                        imageGrid_d0b3320b.style.display = 'none';
+                });
+
+                sendPicsAPI_8c9ab12f.addEventListener('click',function(){
+                        var formBody = Array();
+                        fit=isAllowMode?1:-1;
+                        selectedPicturesArr_f1911b10.forEach((img)=>{
+                                img=img.replace("https","http");
+                                let details = {
+                                        link: img,
+                                        info: "Etrog Addon",
+                                        fit:fit ,
+                                        isImage: '1',
+                                        isFile: '0',
+                                };
+                                formBody.push(Object.keys(details).map(key => encodeURIComponent(key) + '=' + encodeURIComponent(details[key])).join('&'));
+                        });
+                        console.log(formBody);
+                        fetch('https://sifting.etrog.net.il/sifting.php',{
+                                        mode: 'no-cors',
+                                        method: 'POST',
+                                        headers: {'content-type':'application/x-www-form-urlencoded'},
+                                        body: formBody
+                        }).then(response => response.text())  // Change this to .text() if you are not sure about the response type
+                        .then(data => console.log(data))
+                        .catch((error) => {
+                        	console.error('Error:', error);
+                        });
+                        exitBottomBar();
+                        alert("התמונות נשלחו לבדיקה");
+                })
+        }
+        
+}
+uirns.baseListener();

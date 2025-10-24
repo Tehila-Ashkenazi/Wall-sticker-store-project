@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+}
+
+#card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 20%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card:hover {
+    transform: perspective(600px) rotateY(3deg) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img.pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.card .name {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+.card .price {
+    font-size: 1rem;
+    color: #333;
+    margin: 0.2rem 0;
+}
+
+.icon-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.icon, .heart {
+    cursor: pointer;
+    font-size: 1.4rem;
+    color: #555;
+    transition: color 0.2s ease;
+}
+
+.icon:hover {
+    color: #ff69b4;
+}
+
+.heart:hover {
+    color: red;
+}
+
+.message{
+    position: fixed;
+    top: 25vh;
+    left: 85vh;
+  width: 15%;
+  height: 5vh;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+     background-color:rgb(185, 223, 230);
+    color: rgb(237, 78, 105);
+    z-index: 1000;
+    text-align: center;
+ 
+}
+.message.hidden {
+    display: none;
+}
